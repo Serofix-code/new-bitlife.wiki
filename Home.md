@@ -25,11 +25,20 @@ Next Chapter is an original, offline-first browser life simulator. Create a char
 - [Accounts, Saves, Challenges, and Ribbons](Accounts-Saves-and-Ribbons)
 - [Developer Cheats](Developer-Cheats)
 - [Mod Maker — Early Release](Mod-Maker)
+- [Skills, Health, and Wills](Skills-Health-and-Wills)
 
 The website also includes `guide.html`, which presents the game guide directly beside the simulator.
 
 
-## New in v2.9.0
+## New in v2.10.0
+
+- Persistent martial-arts and musical-instrument progression
+- Ongoing health conditions, checkups, diagnoses, treatment, and medical history
+- Editable wills with equal or named-child inheritance
+- Actual inheritance shares shown and applied between generations
+- Original systems chosen from a read-only comparison of the supplied mobile save schema
+
+## Added in v2.9.0
 
 - Unlimited actions across activities, relationships, work, jail, and expansion systems
 - Recording-inspired page, popup, action, and supernatural animations

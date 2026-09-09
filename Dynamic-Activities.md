@@ -1,5 +1,7 @@
 # Dynamic Activities
 
+Actions are unlimited in current versions, so the player can use these systems repeatedly without aging up to refill points.
+
 Activities use age locks, costs, success estimates, and persistent history.
 
 ## Activity centres

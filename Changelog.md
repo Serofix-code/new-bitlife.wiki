@@ -1,5 +1,15 @@
 # Changelog
 
+## v2.10.0
+
+- Added four martial-arts paths with belt progression.
+- Added five musical lesson paths with persistent skill progression.
+- Added conditions that can begin undiagnosed, apply yearly health effects, and be diagnosed or treated.
+- Added a medical-history record for resolved conditions.
+- Added editable wills for equal-child or named-child financial inheritance.
+- Added inheritance-share previews and applied those shares when continuing a generation.
+- Chose these original additions using a read-only comparison of the supplied mobile save schema; no proprietary executable code or artwork was copied.
+
 ## v2.9.0
 
 - Unlimited actions; no action recharge required after aging up
